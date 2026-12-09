@@ -1,0 +1,8 @@
+1;Boston Celtics;Leste;Atlantic;1
+2;New York Knicks;Leste;Atlantic;1
+3;Milwaukee Bucks;Leste;Central;1
+4;Miami Heat;Leste;Southeast;1
+5;Los Angeles Lakers;Oeste;Pacific;1
+6;Golden State Warriors;Oeste;Pacific;1
+7;Denver Nuggets;Oeste;Northwest;1
+8;Dallas Mavericks;Oeste;Southwest;1
